@@ -1,0 +1,52 @@
+body{
+    background-color:#F0F0F0;
+    margin:0;
+    padding:0;
+}
+h2 {
+    color:black;
+    font-family:Arial, Helvetica, sans-serif;
+    text-decoration: underline;
+    font-size:24px;
+    margin-top:20px;
+    margin-bottom:10px; 
+    margin-left: 10px;
+}
+
+.title{
+    color:white;
+    background-color:green;
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:30px;
+    font-weight:bold;
+    text-transform:uppercase; 
+    margin: 5px;
+    
+}
+
+p{
+    color:black;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size:18px;
+    margin:20px;
+    background-color: white;
+    border: green 2px solid;
+    padding:    5px;    
+border-radius: 5px;
+}
+#special-box{
+    background-color: greenyellow;
+    border:green 3px dashed;
+    padding: 10px;
+    margin: 15px;
+    transform: rotate(-1deg);
+    border-radius: 5px;
+}
+.highlight{
+    background-color: yellow;
+    font-weight: bold;
+    color: red;
+}   
